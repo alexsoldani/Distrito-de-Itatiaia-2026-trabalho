@@ -1,0 +1,10 @@
+Eu sou o pastor Alexandre Soldani e sou responsável por 4 congregações da igreja adventista do sétimo dia na cidade de Duque de Caxias.
+As igrejas são: Itatiaia, Sarapuí, Copacabana DC e Dr. Laureano.
+O campo (instituição de trabalho) que pertenço é Associação Rio de Janeiro (ARJ).
+
+Preciso:
+Extrair o máximo de dados dos últimos 5 anos das igrejas do Distrito de Itatiaia.
+Informação de Membros, Informações das metas lançadas nos últimos anos.
+Relatório de crescimento de fidelidade (Financeiro: Dízimos e Ofertas).
+
+Elaborar um planejamento seguindo a técnica SMART para detalhar e acompanhar os passos a serem realizados para alcançar os objetivos propostos pro mim e/ou trazidos pela instituição.
