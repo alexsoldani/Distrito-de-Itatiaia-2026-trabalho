@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornada Pastoral 2026 — Distrito de Itatiaia</title>
+  <meta name="description" content="Planejamento Pastoral Estratégico 2026 — Pastor Alexandre Soldani — Distrito de Itatiaia, Duque de Caxias">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- DICE TRACKER NAV -->
+<nav class="dice-tracker">
+  <div class="dot active" title="Início"></div>
+  <div class="dot" title="Visão Geral"></div>
+  <div class="dot" title="Membros"></div>
+  <div class="dot" title="Demografia"></div>
+  <div class="dot" title="Financeiro"></div>
+  <div class="dot" title="FOFA"></div>
+  <div class="dot" title="GAP"></div>
+  <div class="dot" title="Identidade"></div>
+  <div class="dot" title="Liderança"></div>
+  <div class="dot" title="Novas Gerações"></div>
+  <div class="dot" title="Discipulado"></div>
+  <div class="dot" title="Cronograma"></div>
+  <div class="dot" title="KPIs"></div>
+  <div class="dot" title="Conclusão"></div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="heroSection">
+  <div class="hero-badge">Planejamento Estratégico Pastoral</div>
+  <h1>Jornada <span class="cross">✝</span> Pastoral<br>2026</h1>
+  <p class="hero-sub">Uma caminhada dimensional pelo planejamento do Distrito de Itatiaia — cada bloco, uma casa do tabuleiro da fé.</p>
+  <div class="hero-churches">
+    <span>⛪ Itatiaia</span>
+    <span>⛪ Sarapuí</span>
+    <span>⛪ Copacabana DC</span>
+    <span>⛪ Dr. Laureano</span>
+  </div>
+  <button class="dice-btn" id="diceBtn">
+    <span class="dice-icon">⚄</span> ROLAR O DADO
+  </button>
+</section>
+
+<!-- ===== BLOCK 1: DISTRICT OVERVIEW ===== -->
+<section class="board-section" id="section1">
+  <span class="section-number">01</span>
+  <div class="reveal">
+    <p class="section-label">Casa 01 — Ponto de Partida</p>
+    <h2 class="section-title">Visão Geral do Distrito</h2>
+  </div>
+  <div class="church-grid reveal delay-1">
+    <div class="church-card">
+      <h3>Itatiaia</h3>
+      <p>Congregação sede do distrito, localizada no coração da região.</p>
+    </div>
+    <div class="church-card">
+      <h3>Sarapuí</h3>
+      <p>Congregação com forte tradição e base de membros veteranos.</p>
+    </div>
+    <div class="church-card">
+      <h3>Copacabana DC</h3>
+      <p>Igreja em crescimento na região central de Duque de Caxias.</p>
+    </div>
+    <div class="church-card">
+      <h3>Dr. Laureano</h3>
+      <p>Congregação com potencial de expansão e alcance local.</p>
+    </div>
+  </div>
+  <div class="stat-row reveal delay-2">
+    <div class="stat-card">
+      <span class="number" data-count="496">0</span>
+      <span class="label">Membros Totais</span>
+    </div>
+    <div class="stat-card">
+      <span class="number" data-count="4">0</span>
+      <span class="label">Congregações</span>
+    </div>
+    <div class="stat-card">
+      <span class="number" data-count="239">0</span>
+      <span class="label">Membros Ativos</span>
+    </div>
+    <div class="stat-card">
+      <span class="number" data-count="15">0</span>
+      <span class="label">Metas ARJ</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 2: GER CLASSIFICATION ===== -->
+<section class="board-section" id="section2">
+  <span class="section-number">02</span>
+  <div class="reveal">
+    <p class="section-label">Casa 02 — Diagnóstico</p>
+    <h2 class="section-title">Classificação dos Membros (GER)</h2>
+  </div>
+  <div class="donut-container reveal delay-1" id="donutChart">
+    <canvas id="donutCanvas" width="260" height="260" style="width:260px;height:260px"></canvas>
+    <div class="donut-legend">
+      <div class="legend-item"><div class="legend-dot" style="background:#27ae60"></div>Frequente<span class="legend-val">239 (48,2%)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#c0392b"></div>A Resgatar<span class="legend-val">188 (37,9%)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#e67e22"></div>Não Frequente<span class="legend-val">46 (9,3%)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#2980b9"></div>A Transferir<span class="legend-val">20 (4,0%)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#7f8c8d"></div>Outros<span class="legend-val">3 (0,6%)</span></div>
+    </div>
+  </div>
+  <div class="stat-row reveal delay-2" style="margin-top:2rem">
+    <div class="stat-card" style="border-left:3px solid #c0392b">
+      <span class="number" style="color:#e74c3c">188</span>
+      <span class="label">A Resgatar — Maior Desafio</span>
+    </div>
+    <div class="stat-card" style="border-left:3px solid #27ae60">
+      <span class="number" style="color:#2ecc71">48,2%</span>
+      <span class="label">Taxa de Frequência</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 3: DEMOGRAPHICS ===== -->
+<section class="board-section" id="section3">
+  <span class="section-number">03</span>
+  <div class="reveal">
+    <p class="section-label">Casa 03 — Perfil</p>
+    <h2 class="section-title">Perfil Demográfico</h2>
+  </div>
+  <div class="bar-chart-group reveal delay-1">
+    <div class="bar-chart">
+      <h4>Distribuição por Faixa Etária</h4>
+      <div class="bar-row"><span class="bar-label">0-14 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:24%;background:var(--blue)">46</div></div></div>
+      <div class="bar-row"><span class="bar-label">15-25 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:39%;background:var(--green)">75</div></div></div>
+      <div class="bar-row"><span class="bar-label">26-35 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:36%;background:var(--gold)">70</div></div></div>
+      <div class="bar-row"><span class="bar-label">36-50 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:59%;background:var(--orange)">114</div></div></div>
+      <div class="bar-row"><span class="bar-label">51+ anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:100%;background:var(--red)">191</div></div></div>
+    </div>
+    <div class="bar-chart">
+      <h4>Tempo de Batismo</h4>
+      <div class="bar-row"><span class="bar-label">0-1 ano</span><div class="bar-track"><div class="bar-fill" style="--target-width:4%;background:#3498db">6</div></div></div>
+      <div class="bar-row"><span class="bar-label">2-5 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:96%;background:#2ecc71">133</div></div></div>
+      <div class="bar-row"><span class="bar-label">6-10 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:54%;background:#f39c12">74</div></div></div>
+      <div class="bar-row"><span class="bar-label">11-20 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:100%;background:#e67e22">138</div></div></div>
+      <div class="bar-row"><span class="bar-label">21-60 anos</span><div class="bar-track"><div class="bar-fill" style="--target-width:92%;background:#c0392b">127</div></div></div>
+    </div>
+  </div>
+  <div class="stat-row reveal delay-2" style="margin-top:2rem">
+    <div class="stat-card"><span class="number">45,4%</span><span class="label">Masculino (225)</span></div>
+    <div class="stat-card"><span class="number">54,6%</span><span class="label">Feminino (271)</span></div>
+    <div class="stat-card"><span class="number">53,4%</span><span class="label">Veteranos (11+ anos)</span></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 4: FINANCIAL ===== -->
+<section class="board-section" id="section4">
+  <span class="section-number">04</span>
+  <div class="reveal">
+    <p class="section-label">Casa 04 — Fidelidade</p>
+    <h2 class="section-title">Fidelidade Financeira</h2>
+  </div>
+  <div class="finance-grid reveal delay-1">
+    <div class="finance-card">
+      <p class="fin-label">Dízimos (Jan-Mar)</p>
+      <div class="fin-values">
+        <span class="fin-old">R$ 22.074</span>
+        <span class="fin-arrow">→</span>
+        <span class="fin-new">R$ 25.302</span>
+      </div>
+      <span class="fin-growth">▲ +14,6%</span>
+      <p style="font-size:0.75rem;color:rgba(240,240,245,0.4);margin-top:10px">Comparativo 2021 vs 2026</p>
+    </div>
+    <div class="finance-card">
+      <p class="fin-label">Ofertas (Jan-Mar)</p>
+      <div class="fin-values">
+        <span class="fin-old">R$ 714</span>
+        <span class="fin-arrow">→</span>
+        <span class="fin-new">R$ 874</span>
+      </div>
+      <span class="fin-growth">▲ +22,3%</span>
+      <p style="font-size:0.75rem;color:rgba(240,240,245,0.4);margin-top:10px">Agrupamento Sarapuí/Itatiaia</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 5: SWOT ===== -->
+<section class="board-section" id="section5">
+  <span class="section-number">05</span>
+  <div class="reveal">
+    <p class="section-label">Casa 05 — Análise Estratégica</p>
+    <h2 class="section-title">Análise FOFA (SWOT)</h2>
+  </div>
+  <div class="swot-grid reveal delay-1">
+    <div class="swot-card swot-s">
+      <h4>FORÇAS</h4>
+      <ul>
+        <li>Dízimos +14,6%, Ofertas +22,3%</li>
+        <li>265 membros veteranos (53,4%)</li>
+        <li>121 jovens (24,4%) no distrito</li>
+        <li>4 igrejas em região concentrada</li>
+        <li>139 novos conversos (0-5 anos)</li>
+        <li>Apoio institucional ARJ</li>
+      </ul>
+    </div>
+    <div class="swot-card swot-o">
+      <h4>OPORTUNIDADES</h4>
+      <ul>
+        <li>188 "A resgatar" = +78% potencial</li>
+        <li>75 jovens (15-25) para liderança</li>
+        <li>Pós-batismal reduz apostasia</li>
+        <li>Veteranos como mentores</li>
+        <li>Economia crescente p/ investir</li>
+      </ul>
+    </div>
+    <div class="swot-card swot-w">
+      <h4>FRAQUEZAS</h4>
+      <ul>
+        <li>Só 48,2% de membros frequentes</li>
+        <li>188 (37,9%) a resgatar</li>
+        <li>Apenas 6 batismos no último ano</li>
+        <li>Sem baselines p/ metas ARJ</li>
+        <li>Dados financeiros incompletos</li>
+      </ul>
+    </div>
+    <div class="swot-card swot-t">
+      <h4>AMEAÇAS</h4>
+      <ul>
+        <li>38,5% com 51+ anos — envelhecimento</li>
+        <li>Baixa conversão ≠ compensa perdas</li>
+        <li>Metas ARJ ambiciosas</li>
+        <li>Novos sem discipulado → evasão</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 6: GAP ANALYSIS ===== -->
+<section class="board-section" id="section6">
+  <span class="section-number">06</span>
+  <div class="reveal" id="radarSection">
+    <p class="section-label">Casa 06 — Mapa do Desafio</p>
+    <h2 class="section-title">GAP Analysis — 15 Metas ARJ</h2>
+  </div>
+  <div class="gap-container reveal delay-1">
+    <div class="radar-wrap">
+      <svg class="radar-svg" id="radarChart" viewBox="0 0 340 340"></svg>
+      <div style="display:flex;gap:20px;justify-content:center;margin-top:12px;font-size:0.75rem">
+        <span style="color:#4a9eda">● Meta ARJ 2026</span>
+        <span style="color:#c0392b">● Baseline Atual</span>
+      </div>
+    </div>
+    <div class="goals-list">
+      <div class="goal-row"><span class="goal-num">M1</span><span class="goal-desc">25% membros em programas de identidade</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M2</span><span class="goal-desc">40% congregações c/ pós-batismal</span><span class="goal-status gap">0 de 4</span></div>
+      <div class="goal-row"><span class="goal-num">M3</span><span class="goal-desc">20% líderes treinados</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M5</span><span class="goal-desc">+3% jovens dizimistas</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M7</span><span class="goal-desc">+7% jovens ES diária</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M8</span><span class="goal-desc">5% anciãos jovens</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M9</span><span class="goal-desc">20% jovens em frentes missionárias</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M10</span><span class="goal-desc">+10% membros ES diária</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M11</span><span class="goal-desc">+10% dizimistas</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M13</span><span class="goal-desc">20% treinados em dons</span><span class="goal-status gap">0 de 48</span></div>
+      <div class="goal-row"><span class="goal-num">M14</span><span class="goal-desc">+15% dando estudos bíblicos</span><span class="goal-status gap">A levantar</span></div>
+      <div class="goal-row"><span class="goal-num">M15</span><span class="goal-desc">30% igrejas c/ líder discipulado</span><span class="goal-status gap">0 de 2</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 7: SMART - IDENTITY ===== -->
+<section class="board-section" id="section7">
+  <span class="section-number">07</span>
+  <div class="reveal pillar-identity">
+    <div class="pillar-header">
+      <div class="pillar-icon">📖</div>
+      <div>
+        <p class="section-label">Casa 07 — Pilar I</p>
+        <h2 class="section-title" style="text-align:left;margin-bottom:0">Identidade Adventista</h2>
+      </div>
+    </div>
+  </div>
+  <div class="smart-grid reveal delay-1">
+    <div class="smart-card"><div class="smart-id">1.1</div><h4>Semana de Ênfase em Profecias Bíblicas</h4><p>2 semanas/ano (Daniel e Apocalipse) nas 4 congregações. Meta: 60 participantes.</p><div class="smart-meta"><span class="smart-tag">📅 Mar-Abr / Ago-Set</span><span class="smart-tag">👥 60 part.</span></div></div>
+    <div class="smart-card"><div class="smart-id">1.2</div><h4>Classe de 28 Crenças Fundamentais</h4><p>Classe trimestral de revisão doutrinária, rodízio pelas 4 igrejas. Meta: 100 certificados/ano.</p><div class="smart-meta"><span class="smart-tag">📅 Abr-Dez</span><span class="smart-tag">🎓 100/ano</span></div></div>
+    <div class="smart-card"><div class="smart-id">1.3</div><h4>Culto Jovem Temático: Identidade</h4><p>Culto jovem mensal focado em identidade adventista. Meta: 30 jovens por culto.</p><div class="smart-meta"><span class="smart-tag">📅 Mensal</span><span class="smart-tag">👥 30 jovens</span></div></div>
+    <div class="smart-card"><div class="smart-id">2.1</div><h4>Programa Pós-Batismal "Crescendo na Fé"</h4><p>Programa de 6 meses para novos conversos: encontro semanal. Meta: 2 de 4 congregações.</p><div class="smart-meta"><span class="smart-tag">📅 Mai-Out</span><span class="smart-tag">⛪ 2 igrejas</span></div></div>
+    <div class="smart-card"><div class="smart-id">2.2</div><h4>Mentores para Novos Conversos</h4><p>Recrutar e treinar 10 mentores. Acompanham novos conversos por 6 meses.</p><div class="smart-meta"><span class="smart-tag">📅 Abr-Jun</span><span class="smart-tag">🤝 10 mentores</span></div></div>
+    <div class="smart-card"><div class="smart-id">2.3</div><h4>Evento Boas-Vindas Trimestral</h4><p>Almoço/evento para novos membros com líderes e veteranos. 4 eventos no ano.</p><div class="smart-meta"><span class="smart-tag">📅 Jun, Set, Dez</span><span class="smart-tag">🎉 4 eventos</span></div></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 8: SMART - LEADERSHIP ===== -->
+<section class="board-section" id="section8">
+  <span class="section-number">08</span>
+  <div class="reveal pillar-leadership">
+    <div class="pillar-header">
+      <div class="pillar-icon">👑</div>
+      <div>
+        <p class="section-label">Casa 08 — Pilar II</p>
+        <h2 class="section-title" style="text-align:left;margin-bottom:0">Liderança</h2>
+      </div>
+    </div>
+  </div>
+  <div class="smart-grid reveal delay-1">
+    <div class="smart-card"><div class="smart-id">3.1</div><h4>Seminário Trimestral de Capacitação</h4><p>T1-Teologia, T2-Pastoral, T3-Administração, T4-Missão. Meta: 20% completam ciclo.</p><div class="smart-meta"><span class="smart-tag">📅 Mai, Jul, Set, Nov</span><span class="smart-tag">📊 20%</span></div></div>
+    <div class="smart-card"><div class="smart-id">3.2</div><h4>Mentoria 1-a-1 para Anciãos</h4><p>Pastor mentora 2 anciãos/semestre com encontros mensais + visitas pastorais.</p><div class="smart-meta"><span class="smart-tag">📅 Abr 2026 - Mar 2027</span><span class="smart-tag">🤝 4 anciãos</span></div></div>
+    <div class="smart-card"><div class="smart-id">3.3</div><h4>Biblioteca de Recursos para Líderes</h4><p>Acervo compartilhado (digital + físico) com 20 recursos essenciais.</p><div class="smart-meta"><span class="smart-tag">📅 Abr-Mai</span><span class="smart-tag">📚 20 recursos</span></div></div>
+    <div class="smart-card"><div class="smart-id">4.1</div><h4>Autoavaliação Semestral</h4><p>Ferramenta ARJ: pregação, visitação, liderança, administração, devoção.</p><div class="smart-meta"><span class="smart-tag">📅 Jun e Dez</span><span class="smart-tag">✅ 2 avaliações</span></div></div>
+    <div class="smart-card"><div class="smart-id">4.2</div><h4>Mentoria ARJ</h4><p>Programa oficial de mentoria/acompanhamento pastoral da ARJ. 8+ encontros.</p><div class="smart-meta"><span class="smart-tag">📅 Mar-Dez</span><span class="smart-tag">🎯 8 encontros</span></div></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 9: SMART - NEW GENERATIONS ===== -->
+<section class="board-section" id="section9">
+  <span class="section-number">09</span>
+  <div class="reveal pillar-generations">
+    <div class="pillar-header">
+      <div class="pillar-icon">🌱</div>
+      <div>
+        <p class="section-label">Casa 09 — Pilar III</p>
+        <h2 class="section-title" style="text-align:left;margin-bottom:0">Novas Gerações</h2>
+      </div>
+    </div>
+  </div>
+  <div class="smart-grid reveal delay-1">
+    <div class="smart-card"><div class="smart-id">5.1</div><h4>Campanha "Fidelidade Jovem"</h4><p>Campanha semestral de mordomia para jovens (15-25) com testemunhos e desafio.</p><div class="smart-meta"><span class="smart-tag">📅 Mai e Out</span><span class="smart-tag">📈 +3%</span></div></div>
+    <div class="smart-card"><div class="smart-id">6.1</div><h4>Encontro "Compromisso Total"</h4><p>Retiro anual de consagração com convite ao pacto de fidelidade integral.</p><div class="smart-meta"><span class="smart-tag">📅 Jul</span><span class="smart-tag">🙏 +2 jovens</span></div></div>
+    <div class="smart-card"><div class="smart-id">7.1</div><h4>Grupo WhatsApp ES Jovem</h4><p>Resumo diário da lição + pergunta reflexiva às 6h. Desafio de 90 dias.</p><div class="smart-meta"><span class="smart-tag">📅 Abr (contínuo)</span><span class="smart-tag">📱 +5 jovens</span></div></div>
+    <div class="smart-card"><div class="smart-id">7.2</div><h4>Classe ES Interativa para Jovens</h4><p>Classe de Escola Sabatina específica para jovens com metodologia interativa.</p><div class="smart-meta"><span class="smart-tag">📅 Semanal</span><span class="smart-tag">👥 20 jovens</span></div></div>
+    <div class="smart-card"><div class="smart-id">8.1</div><h4>Programa Jovens Líderes</h4><p>3 jovens: 6 meses sombra de ancião + 6 meses liderança supervisionada.</p><div class="smart-meta"><span class="smart-tag">📅 Abr 26 - Abr 27</span><span class="smart-tag">👑 1+ ancião jovem</span></div></div>
+    <div class="smart-card"><div class="smart-id">9.1</div><h4>Grupo Missionário Jovem</h4><p>Estudos bíblicos em duplas, visitação, projeto social. Meta: 15 jovens ativos.</p><div class="smart-meta"><span class="smart-tag">📅 Semestral</span><span class="smart-tag">🌍 15 jovens</span></div></div>
+    <div class="smart-card"><div class="smart-id">9.2</div><h4>Projeto Social "Jovens em Ação"</h4><p>2 ações sociais por semestre com protagonismo jovem.</p><div class="smart-meta"><span class="smart-tag">📅 Jun, Ago, Out, Dez</span><span class="smart-tag">❤️ 4 ações</span></div></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 10: SMART - DISCIPLESHIP ===== -->
+<section class="board-section" id="section10">
+  <span class="section-number">10</span>
+  <div class="reveal pillar-discipleship">
+    <div class="pillar-header">
+      <div class="pillar-icon">🕊️</div>
+      <div>
+        <p class="section-label">Casa 10 — Pilar IV</p>
+        <h2 class="section-title" style="text-align:left;margin-bottom:0">Discipulado</h2>
+      </div>
+    </div>
+  </div>
+  <div class="smart-grid reveal delay-1">
+    <div class="smart-card"><div class="smart-id">10.1</div><h4>Campanha "40 Dias com a Palavra"</h4><p>Campanha distrital de 40 dias de estudo diário com WhatsApp e certificado.</p><div class="smart-meta"><span class="smart-tag">📅 Mai-Jun / Set-Out</span><span class="smart-tag">📖 +24 membros</span></div></div>
+    <div class="smart-card"><div class="smart-id">10.2</div><h4>Revitalização da Escola Sabatina</h4><p>Treinar 8 professores (2/igreja) em métodos interativos.</p><div class="smart-meta"><span class="smart-tag">📅 Abr</span><span class="smart-tag">👩‍🏫 8 professores</span></div></div>
+    <div class="smart-card"><div class="smart-id">11.1</div><h4>Semana de Mordomia Cristã</h4><p>Estudos bíblicos sobre fidelidade + testemunhos + desafio de 3 meses.</p><div class="smart-meta"><span class="smart-tag">📅 Mai e Out</span><span class="smart-tag">💰 +10%</span></div></div>
+    <div class="smart-card"><div class="smart-id">12.1</div><h4>Pacto de Fidelidade Total</h4><p>Após mordomia, pacto integral com acompanhamento trimestral.</p><div class="smart-meta"><span class="smart-tag">📅 Mai, Out, Dez</span><span class="smart-tag">🤝 +10%</span></div></div>
+    <div class="smart-card"><div class="smart-id">13.1</div><h4>Seminário "Descobrindo Seus Dons"</h4><p>Seminário de dons espirituais com inventário e plano de ação pessoal.</p><div class="smart-meta"><span class="smart-tag">📅 Jun e Ago</span><span class="smart-tag">🎁 48 membros</span></div></div>
+    <div class="smart-card"><div class="smart-id">14.1</div><h4>Treinamento Estudos Bíblicos</h4><p>Curso prático de 4 semanas: como dar estudos bíblicos.</p><div class="smart-meta"><span class="smart-tag">📅 Jun-Jul</span><span class="smart-tag">📝 36 treinados</span></div></div>
+    <div class="smart-card"><div class="smart-id">15.1</div><h4>Líder de Discipulado</h4><p>Identificar e capacitar líder em cada igreja organizada.</p><div class="smart-meta"><span class="smart-tag">📅 Abr-Jun</span><span class="smart-tag">⛪ 1-2 líderes</span></div></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 11: TIMELINE ===== -->
+<section class="board-section" id="section11">
+  <span class="section-number">11</span>
+  <div class="reveal">
+    <p class="section-label">Casa 11 — Cronograma</p>
+    <h2 class="section-title">Marcos Principais 2026</h2>
+  </div>
+  <div class="timeline reveal delay-1">
+    <div class="timeline-item"><p class="timeline-month">Abril 2026</p><p class="timeline-desc">Levantamento de baselines + início dos programas contínuos (WhatsApp ES, Classe Interativa Jovem)</p></div>
+    <div class="timeline-item"><p class="timeline-month">Maio 2026</p><p class="timeline-desc">1ª campanha "40 Dias" + Mordomia + Lançamento do programa pós-batismal "Crescendo na Fé"</p></div>
+    <div class="timeline-item"><p class="timeline-month">Junho 2026</p><p class="timeline-desc">Seminário de Dons + Treinamento de Estudos Bíblicos + 1º Evento Boas-Vindas</p></div>
+    <div class="timeline-item"><p class="timeline-month">Julho 2026</p><p class="timeline-desc">Retiro "Compromisso Total" jovens + 2º Seminário de Líderes</p></div>
+    <div class="timeline-item"><p class="timeline-month">Agosto 2026</p><p class="timeline-desc">Início das Duplas Missionárias + 2ª ação social "Jovens em Ação"</p></div>
+    <div class="timeline-item"><p class="timeline-month">Setembro 2026</p><p class="timeline-desc">2ª Semana de Profecias + 2ª campanha "40 Dias" + Revisão semestral</p></div>
+    <div class="timeline-item"><p class="timeline-month">Outubro 2026</p><p class="timeline-desc">2ª Mordomia + 2ª Campanha Fidelidade Jovem</p></div>
+    <div class="timeline-item"><p class="timeline-month">Dezembro 2026</p><p class="timeline-desc">Autoavaliação final + Revisão anual + Relatório para ARJ</p></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 12: KPIS ===== -->
+<section class="board-section" id="section12">
+  <span class="section-number">12</span>
+  <div class="reveal">
+    <p class="section-label">Casa 12 — Acompanhamento</p>
+    <h2 class="section-title">Indicadores & KPIs</h2>
+  </div>
+  <div class="kpi-grid reveal delay-1">
+    <div class="kpi-card"><p class="kpi-freq">Semanal</p><h4>Checklist de Atividades</h4><p>Revisão das atividades da semana. Verificar visitas realizadas.</p></div>
+    <div class="kpi-card"><p class="kpi-freq">Mensal</p><h4>Dashboard de KPIs</h4><p>Atualizar 15 metas ARJ + 8 indicadores operacionais. Reunião com anciãos.</p></div>
+    <div class="kpi-card"><p class="kpi-freq">Trimestral</p><h4>Avaliação Distrital</h4><p>Reunião geral com todos os líderes. Ajustar ações se necessário.</p></div>
+    <div class="kpi-card"><p class="kpi-freq">Semestral</p><h4>Autoavaliação Pastoral</h4><p>Relatório parcial para ARJ. Revisão de metas e calibração.</p></div>
+    <div class="kpi-card"><p class="kpi-freq">Anual</p><h4>Relatório Final</h4><p>Análise de metas alcançadas. Planejamento 2027.</p></div>
+  </div>
+  <div class="stat-row reveal delay-2" style="margin-top:2rem">
+    <div class="stat-card"><span class="number" style="font-size:1.5rem">15</span><span class="label">Metas ARJ</span></div>
+    <div class="stat-card"><span class="number" style="font-size:1.5rem">26</span><span class="label">Ações SMART</span></div>
+    <div class="stat-card"><span class="number" style="font-size:1.5rem">30</span><span class="label">Itens no Checklist</span></div>
+    <div class="stat-card"><span class="number" style="font-size:1.5rem">188</span><span class="label">Membros a Resgatar</span></div>
+  </div>
+</section>
+
+<!-- ===== FINAL SECTION ===== -->
+<section class="final-section" id="finalSection">
+  <div class="reveal">
+    <h2>Soli Deo Gloria</h2>
+    <p style="max-width:600px;color:rgba(240,240,245,0.5);line-height:1.8;font-size:0.95rem">
+      Este planejamento foi elaborado com base em dados reais extraídos do sistema ACMS em março de 2026, 
+      seguindo a metodologia SMART e alinhado às 4 prioridades estratégicas da DSA e às 15 metas da ARJ/USeB.
+    </p>
+    <div class="signature">Pastor Alexandre Soldani</div>
+    <p class="signature-role">Distrito de Itatiaia — ARJ — Março 2026</p>
+    <div style="margin-top:3rem;display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+      <span class="smart-tag" style="font-size:0.75rem">📖 Identidade</span>
+      <span class="smart-tag" style="font-size:0.75rem">👑 Liderança</span>
+      <span class="smart-tag" style="font-size:0.75rem">🌱 Novas Gerações</span>
+      <span class="smart-tag" style="font-size:0.75rem">🕊️ Discipulado</span>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
